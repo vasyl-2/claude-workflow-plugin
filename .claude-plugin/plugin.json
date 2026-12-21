@@ -3,7 +3,7 @@
   "description": "Set up and manage Claude Workflow System - structured development workflows, agents, and CI/CD integration for any project",
   "version": "1.3.1",
   "author": {
-    "name": "Svitla Systems"
+    "name": "Vasyl"
   },
   "homepage": "https://github.com/vasyl-2/claude-workflow-plugin",
   "repository": "https://github.com/vasyl-2/claude-workflow-plugin",
