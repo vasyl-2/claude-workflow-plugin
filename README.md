@@ -10,10 +10,7 @@ for all maintenance, customization, and support of this codebase.
 
 | | |
 |---|---|
-| **Version** | Plugin v1.3.1 — Compatible with Workflow System v2.4.0 |
-| **Support Contact** | Johann Beukes (j.beukes@svitla.com) |
-| **Original Creator** | Johann Beukes (johann@red-blue.ai) — Attribution only, not for support |
-| **License** | Apache 2.0 — See LICENSE and NOTICE files |
+
 
 **DISCLAIMER**: This software is provided "AS IS" without warranties of any kind,
 express or implied. There are no guarantees of fitness for any particular purpose.
